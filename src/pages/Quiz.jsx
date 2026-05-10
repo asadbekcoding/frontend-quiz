@@ -6,12 +6,12 @@ function Quiz() {
   // console.log("hello");
   const { title } = useParams();
   const {
-    data: data,
+    data: datas,
     isPending,
     error,
   } = useFetch(`http://localhost:3000/quizzes`);
 
-  console.log(data);
+  console.log(datas);
 
   useEffect(() => {
     document.title = "Quiz" + " " + title;
