@@ -1,5 +1,5 @@
 {
-  "quizzes": [
+  "datas": [
     {
       "title": "HTML",
       "color": "#FFF1E9",
@@ -353,5 +353,8 @@
         }
       ]
     }
-  ]
+  ],
+  "total": 4,
+  "skip": 0,
+  "limit": 0
 }

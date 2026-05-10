@@ -6,12 +6,12 @@ function Quiz() {
   // console.log("hello");
   const { title } = useParams();
   const {
-    data: quizzes,
+    data: data,
     isPending,
     error,
-  } = useFetch(
-    `https://online-json-server-api.up.railway.app/project/669cab971d2cd3eb114431ee/quizzes?title=${title}`,
-  );
+  } = useFetch(`http://localhost:3000/quizzes`);
+
+  console.log(data);
 
   useEffect(() => {
     document.title = "Quiz" + " " + title;
@@ -21,7 +21,7 @@ function Quiz() {
     <section className="quiz-container container">
       {isPending && <h3>Loading...</h3>}
       {error && <h3>{error}</h3>}
-      {quizzes && <Test questions={quizzes.data[0]} />}
+      {quizzes && <Test />}
     </section>
   );
 }
